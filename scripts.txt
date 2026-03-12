@@ -1,0 +1,1 @@
+lms load qwen/qwen3-vl-8b --context-length 262144 --gpu 0.4
